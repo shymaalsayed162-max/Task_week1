@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cairo Coffee House</title>
+</head>
+<body>
+    <!-- Hands-on: HTML Fundamentals (Session 2) - no semantic tags, no div, no span -->
+
+    <h1>Cairo Coffee House</h1>
+    <p>Fresh coffee, <em>every single day</em>.</p>
+    <p>
+        <a href="#about">About</a> |
+        <a href="#menu">Menu</a> |
+        <a href="#order">Order</a> |
+        <a href="https://developer.mozilla.org" target="_blank">Learn HTML (absolute link)</a>
+    </p>
+
+    <hr>
+
+    <h2 id="about">About Us</h2>
+    <p>We are a small coffee shop in <strong>Zagazig</strong>. We roast our beans every morning.</p>
+    <img src="images/download (4).jfif" alt="coffe" width="150px">
+
+    <h2 id="menu">Our Menu</h2>
+
+    <h3>Drinks (unordered list)</h3>
+    <ul>
+        <li>Espresso</li>
+        <li>Cappuccino</li>
+        <li>Turkish Coffee</li>
+    </ul>
+
+    <h3>How to order (ordered list)</h3>
+    <ol>
+        <li>Choose your drink</li>
+        <li>Fill the form below</li>
+        <li>Press Send</li>
+    </ol>
+
+    <h3>Prices (table)</h3>
+    <table border="1" cellpadding="6">
+        <tr>
+            <th>Drink</th>
+            <th>Size</th>
+            <th>Price (EGP)</th>
+        </tr>
+        <tr>
+            <td>Espresso</td>
+            <td>Small</td>
+            <td>40</td>
+        </tr>
+        <tr>
+            <td>Cappuccino</td>
+            <td>Medium</td>
+            <td>65</td>
+        </tr>
+        <tr>
+            <td>Turkish Coffee</td>
+            <td>Small</td>
+            <td>35</td>
+        </tr>
+    </table>
+
+    <h2>Customer Review</h2>
+    <p>"Best cappuccino in town!" - <strong>Sara</strong></p>
+
+    <h2 id="order">Place Your Order (form)</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="qty">Quantity:</label>
+        <input type="number" id="qty" name="qty" min="1" max="10" value="1"><br><br>
+
+        <label for="date">Pickup date:</label>
+        <input type="date" id="date" name="date"><br><br>
+
+        <label for="drink">Drink:</label>
+        <select id="drink" name="drink">
+            <option>Espresso</option>
+            <option>Cappuccino</option>
+            <option>Turkish Coffee</option>
+        </select><br><br>
+
+        Sugar:
+        <input type="radio" id="sweet" name="sugar" value="sweet">
+        <label for="sweet">Sweet</label>
+        <input type="radio" id="plain" name="sugar" value="plain">
+        <label for="plain">Plain</label><br><br>
+
+        <input type="checkbox" id="takeaway" name="takeaway">
+        <label for="takeaway">Takeaway</label><br><br>
+
+        <label for="notes">Notes:</label><br>
+        <textarea id="notes" name="notes" rows="3" cols="30"></textarea><br><br>
+
+        <button type="submit">Send Order</button>
+    </form>
+
+    <hr>
+
+    <p>&copy; 2026 Cairo Coffee House. All rights reserved.</p>
+</body>
+</html>
